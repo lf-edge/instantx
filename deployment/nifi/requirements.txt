@@ -2,4 +2,4 @@
 # (see Dockerfile.nifi). Keep these in step with the runtime dependencies declared in
 # nifi-scripts/pyproject.toml, which is what the unit tests run against.
 asn1tools==0.169.0
-xmltodict==1.0.4
+xmltodict==1.0.5
